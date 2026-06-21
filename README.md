@@ -18,7 +18,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://eg.linkedin.com/in/esraa-sholkamy)  
 📧 Email: esraa.msholkamy@gmail.com  
-🌍 Location: Minya, Egypt
+🌍 Location: Giza, Egypt
 
 ---
 
