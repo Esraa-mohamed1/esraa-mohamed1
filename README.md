@@ -1,103 +1,161 @@
-# 🙋‍♀️ Welcome to Esraa Mohamed's GitHub
+<!-- ═════════════ HEADER ═════════════ -->
+<div align="center">
 
-<h1 align="center">Full-Stack Developer | Open Source Enthusiast | Flutter devolper</h1>
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Esraa%20Mohamed&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%F0%9F%8E%AE%20Player%20One%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Esraa Mohamed header" />
 
----
+<a href="https://github.com/Esraa-mohamed1">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=720&lines=%3E+Full-Stack+Developer;%3E+Open+Source+Enthusiast;%3E+React+%7C+Next.js+%7C+Angular+%7C+Flutter;%3E+Clean+architecture+%7C+AI-driven+solutions;%3E+Loading+next+quest..." alt="Typing animation" />
+</a>
 
-👩‍💻 I'm a full-stack developer with strong hands-on experience in building responsive, scalable web and mobile apps using technologies like Flutter, Vue.js, React, Node.js, PHP, Django, and MongoDB.  
-🎓 **Graduated from ITI's Open Source Full-Stack Professional Training Program (Minya Branch)**.  
-🛠️ Passionate about clean architecture, AI-driven solutions, and agile software development.  
-🏆 ECPC finalist and HuaweiICT Golden Medalist with a solid track record of delivering impactful software projects.
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=Esraa-mohamed1&label=PLAYER%20VIEWS&style=for-the-badge&color=7B2FF7" alt="Profile views" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Status" />
+<img src="https://img.shields.io/badge/LOCATION-GIZA%2C%20EGYPT-F72585?style=for-the-badge&labelColor=0D1117" alt="Location" />
 
-### 📬 Connect with Me
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://eg.linkedin.com/in/esraa-sholkamy)  
-📧 Email: esraa.msholkamy@gmail.com  
-🌍 Location: Giza, Egypt
+<br/>
 
----
+<!-- ═════════════ PLAYER PROFILE ═════════════ -->
+## 🕹️ Player Profile
 
-### 🛠 Technical Skills
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  NAME    : Esraa Mohamed                                     │
+│  CLASS   : Full-Stack Developer                              │
+│  GUILD   : ITI Open Source Full-Stack Track (Minya Branch)   │
+│  TITLES  : ECPC Finalist • Huawei ICT Gold Medalist          │
+│  FOCUS   : Clean architecture • AI-driven solutions • Agile  │
+└──────────────────────────────────────────────────────────────┘
+```
 
-#### 💻 Front-End
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+👩‍💻 Full-stack developer with strong hands-on experience building responsive, scalable web and mobile apps with **Flutter, Vue.js, React, Node.js, PHP, Django, and MongoDB**.
+🎓 Graduate of **ITI's Open Source Full-Stack Professional Training Program (Minya Branch)**.
+🛠️ Passionate about clean architecture, AI-driven solutions, and agile software development.
+🏆 ECPC finalist and Huawei ICT Gold Medalist with a solid track record of delivering impactful software.
 
-#### 🔧 Back-End
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<br/>
 
-#### 🗃 Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<!-- ═════════════ CONTACT ═════════════ -->
+## 📡 Connect
 
-#### ☁️ DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![RedHat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/esraa-sholkamy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:esraa.msholkamy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Esraa-mohamed1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-### 📚 Notable Projects
+</div>
 
-- 💼 [Job Board (Laravel + Vue.js)](https://github.com/omarokstar/job-board-laravel-api)  
-- 🏥 [Medical Portal (Django + React)](https://github.com/Esraa-mohamed1/react-medical-site)  
-- 🌍 [Adventures & Travelling Website (Vue.js)](https://github.com/Salma457/Vue-Project)  
-- 🤖 **AI-Powered Mental Health Support System** *(Graduation Project)*  
-  A smart assistant that detects mental health disorders, suggests doctors, offers emotional support, and allows users to book appointments.
+<br/>
 
----
+<!-- ═════════════ SKILL TREE ═════════════ -->
+## 🌳 Skill Tree
 
-### 🏆 Awards & Achievements
+<div align="center">
 
-- 🥇 Huawei ICT Golden Medalist – National Level  
-- 💡 ECPC 2023 Finalist  
-- 🏅 Cisco Certified Network Associate (CCNA)  
-- 📜 Huawei HCAI Certified  
-- 🏆 IBM Cloud Developer Badge Winner  
+**⚔️ Front-End**
 
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,flutter,html,css,tailwind,bootstrap,js,ts&theme=dark" alt="Front-end skills" />
 
-### 💼 Work Experience-
-- **Full Stack instructor** – *NTI* – Teaching MEAN and MERN stacks and mentoring trainees through practical and capstone projects.  
-- **Full Stack Developer** – *Tiqnia Software Solutions* – Building full stack production web applications with reusable UI components and RESTful API integration
-- **Flutter Developer** – *Freelance (Ma3ak App)* – Built a Flutter e-commerce delivery app with order tracking and notifications  
-- **Site Coordinator** – *Elmentor* – Managed daily operations and coordinated schedules  
-- **Backend Developer** – *NetExperts (Riyadh)* – Developed APIs with Node.js & MongoDB  
-- **Frontend Developer** – *GDSC* – Developed responsive UIs in React  
-- **C++ Instructor** – *Nahda CPC* – Taught programming fundamentals and led workshops  
+**🛡️ Back-End**
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel,django,python&theme=dark" alt="Back-end skills" />
 
-### 🎓 Education & Training
+**💎 Databases**
 
-- 🎓 **BSc in Computer Science**, Nahda University (2024)  
-- 👩‍💻 **Graduated from ITI – Open Source Full-Stack Track**  
-- 📚 **Huawei, Cisco, IBM, and Cloud Training Programs**  
-- 🤖 Developed a **Sign Language Recognition App** using VGG19 & Flutter for graduation project  
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="Databases" />
 
----
+**🧰 DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,redhat,bash&theme=dark" alt="DevOps and tools" />
+
+</div>
+
+<br/>
+
+<!-- ═════════════ QUEST LOG ═════════════ -->
+## 💼 Quest Log (Work Experience)
+
+| 🎯 Role | 🏰 Guild | ⚡ Mission |
+|---|---|---|
+| **Full Stack Instructor** | NTI | Teaching MEAN and MERN stacks and mentoring trainees through practical and capstone projects |
+| **Full Stack Developer** | Tiqnia Software Solutions | Building full-stack production web applications with reusable UI components and RESTful API integration |
+| **Flutter Developer** | Freelance (Ma3ak App) | Built a Flutter e-commerce delivery app with order tracking and notifications |
+| **Site Coordinator** | Elmentor | Managed daily operations and coordinated schedules |
+| **Backend Developer** | NetExperts (Riyadh) | Developed APIs with Node.js and MongoDB |
+| **Frontend Developer** | GDSC | Developed responsive UIs in React |
+| **C++ Instructor** | Nahda CPC | Taught programming fundamentals and led workshops |
+
+<br/>
+
+<!-- ═════════════ PROJECTS ═════════════ -->
+## 🗺️ Missions (Notable Projects)
+
+| 🏗️ Mission | 🧩 Tech Stack | 🔗 Link |
+|---|---|---|
+| 💼 **Job Board** | Laravel + Vue.js | [Open repo](https://github.com/omarokstar/job-board-laravel-api) |
+| 🏥 **Medical Portal** | Django + React | [Open repo](https://github.com/Esraa-mohamed1/react-medical-site) |
+| 🌍 **Adventures & Travelling Website** | Vue.js | [Open repo](https://github.com/Salma457/Vue-Project) |
+| 🤖 **AI-Powered Mental Health Support System** *(Graduation Project)* | AI assistant | Detects mental health disorders, suggests doctors, offers emotional support, and lets users book appointments |
+
+<br/>
+
+<!-- ═════════════ ACHIEVEMENTS ═════════════ -->
+## 🏆 Achievements Unlocked
+
+<div align="center">
+
+![Huawei](https://img.shields.io/badge/🥇_Huawei_ICT-Golden_Medalist_(National)-FFD700?style=for-the-badge&labelColor=0D1117)
+![ECPC](https://img.shields.io/badge/💡_ECPC_2023-Finalist-00F5A0?style=for-the-badge&labelColor=0D1117)
+![CCNA](https://img.shields.io/badge/🏅_Cisco-CCNA_Certified-1BA0D7?style=for-the-badge&labelColor=0D1117)
+![HCAI](https://img.shields.io/badge/📜_Huawei-HCAI_Certified-CF0A2C?style=for-the-badge&labelColor=0D1117)
+![IBM](https://img.shields.io/badge/🏆_IBM_Cloud-Developer_Badge_Winner-1F70C1?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
+<br/>
+
+<!-- ═════════════ EDUCATION ═════════════ -->
+## 🎓 Training Grounds
+
+- 🎓 **BSc in Computer Science**, Nahda University (2024)
+- 👩‍💻 **ITI**: Open Source Full-Stack Track (graduate)
+- 📚 Huawei, Cisco, IBM, and Cloud training programs
+- 🤖 Graduation project: **Sign Language Recognition App** built with VGG19 & Flutter
+
+<br/>
+
+<!-- ═════════════ STATS ═════════════ -->
+## 📊 Player Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Esraa-mohamed1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Esraa-mohamed1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Esraa-mohamed1&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak stats" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Esraa-mohamed1&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Esraa-mohamed1&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" />
+
+</div>
+
+<br/>
+
+<!-- ═════════════ FOOTER ═════════════ -->
+<div align="center">
 
 ### 🌟 Fun Fact
 
-I'm passionate about AI, open source, and turning real-world challenges into smart solutions 🌍  
-> “Tech is not just my career—it's my creative playground.” 🚀
+I'm passionate about AI, open source, and turning real-world challenges into smart solutions 🌍
+
+> *"Tech is not just my career. It's my creative playground."* 🚀
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=F72585&center=true&vCenter=true&width=420&lines=Press+START+to+collaborate;GAME+ON+%F0%9F%8E%AE" alt="Footer typing animation" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer wave" />
+
+</div>
