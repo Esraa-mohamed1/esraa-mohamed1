@@ -77,8 +77,9 @@
 
 ---
 
-### 💼 Work Experience
-
+### 💼 Work Experience-
+- **Full Stack instructor** – *NTI* – Teaching MEAN and MERN stacks and mentoring trainees through practical and capstone projects.  
+- **Full Stack Developer** – *Tiqnia Software Solutions* – Building full stack production web applications with reusable UI components and RESTful API integration
 - **Flutter Developer** – *Freelance (Ma3ak App)* – Built a Flutter e-commerce delivery app with order tracking and notifications  
 - **Site Coordinator** – *Elmentor* – Managed daily operations and coordinated schedules  
 - **Backend Developer** – *NetExperts (Riyadh)* – Developed APIs with Node.js & MongoDB  
