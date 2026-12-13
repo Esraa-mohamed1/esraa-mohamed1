@@ -1,10 +1,10 @@
 <!-- ═════════════ HEADER ═════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Esraa%20Mohamed&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%F0%9F%8E%AE%20Player%20One%20%E2%80%A2%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Esraa Mohamed header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:F72585,100:FF8A00&height=220&section=header&text=Esraa%20Mohamed&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%F0%9F%8E%AE%20Full-Stack%20Developer%20%E2%80%A2%20NTI%20Instructor%20%E2%80%A2%20Professional%20Bug%20Whisperer&descSize=18&descAlignY=58" alt="Esraa Mohamed header" />
 
 <a href="https://github.com/Esraa-mohamed1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=720&lines=%3E+Full-Stack+Developer;%3E+Open+Source+Enthusiast;%3E+React+%7C+Next.js+%7C+Angular+%7C+Flutter;%3E+Clean+architecture+%7C+AI-driven+solutions;%3E+Loading+next+quest..." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=760&lines=%3E+while%28%21coffee%29+%7B+sleep%28%29%3B+%7D;%3E+Turning+coffee+into+code+%E2%98%95;%3E+Teaching+NTI+trainees+to+break+%28and+fix%29+things;%3E+It+works+on+my+machine+%C2%AF%5C_%28%E3%83%84%29_%2F%C2%AF;%3E+git+commit+-m+%22fixed+it+for+real+this+time%22" alt="Typing animation" />
 </a>
 
 <br/>
@@ -18,12 +18,12 @@
 <br/>
 
 <!-- ═════════════ PLAYER PROFILE ═════════════ -->
-## 🕹️ Player Profile
+## 🕹️ Player Profile (Bugs Not Included)
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │  NAME    : Esraa Mohamed                                     │
-│  CLASS   : Full-Stack Developer                              │
+│  CLASS   : Full-Stack Developer & NTI Instructor             │
 │  GUILD   : ITI Open Source Full-Stack Track (Minya Branch)   │
 │  TITLES  : ECPC Finalist • Huawei ICT Gold Medalist          │
 │  FOCUS   : Clean architecture • AI-driven solutions • Agile  │
@@ -31,6 +31,7 @@
 ```
 
 👩‍💻 Full-stack developer with strong hands-on experience building responsive, scalable web and mobile apps with **Flutter, Vue.js, React, Node.js, PHP, Django, and MongoDB**.
+👩‍🏫 **Full Stack Instructor at NTI**, teaching MEAN and MERN stacks and helping trainees ship real projects (and survive their first merge conflict).
 🎓 Graduate of **ITI's Open Source Full-Stack Professional Training Program (Minya Branch)**.
 🛠️ Passionate about clean architecture, AI-driven solutions, and agile software development.
 🏆 ECPC finalist and Huawei ICT Gold Medalist with a solid track record of delivering impactful software.
@@ -38,7 +39,7 @@
 <br/>
 
 <!-- ═════════════ CONTACT ═════════════ -->
-## 📡 Connect
+## 📡 Ping Me (No Timeout, I Promise)
 
 <div align="center">
 
@@ -51,7 +52,7 @@
 <br/>
 
 <!-- ═════════════ SKILL TREE ═════════════ -->
-## 🌳 Skill Tree
+## 🌳 Skill Tree (Stack Overflow Optional)
 
 <div align="center">
 
@@ -76,7 +77,7 @@
 <br/>
 
 <!-- ═════════════ QUEST LOG ═════════════ -->
-## 💼 Quest Log (Work Experience)
+## 💼 Quest Log (Where I Fixed Things)
 
 | 🎯 Role | 🏰 Guild | ⚡ Mission |
 |---|---|---|
@@ -91,7 +92,7 @@
 <br/>
 
 <!-- ═════════════ PROJECTS ═════════════ -->
-## 🗺️ Missions (Notable Projects)
+## 🗺️ Missions (Compiled Successfully)
 
 | 🏗️ Mission | 🧩 Tech Stack | 🔗 Link |
 |---|---|---|
@@ -103,7 +104,7 @@
 <br/>
 
 <!-- ═════════════ ACHIEVEMENTS ═════════════ -->
-## 🏆 Achievements Unlocked
+## 🏆 Achievements Unlocked (No Cheat Codes)
 
 <div align="center">
 
@@ -118,7 +119,7 @@
 <br/>
 
 <!-- ═════════════ EDUCATION ═════════════ -->
-## 🎓 Training Grounds
+## 🎓 Training Grounds (Tutorial Level)
 
 - 🎓 **BSc in Computer Science**, Nahda University (2024)
 - 👩‍💻 **ITI**: Open Source Full-Stack Track (graduate)
@@ -128,18 +129,14 @@
 <br/>
 
 <!-- ═════════════ STATS ═════════════ -->
-## 📊 Player Stats
+## 📊 Player Stats (git blame Says It Was Me)
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Esraa-mohamed1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Esraa-mohamed1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Esraa-mohamed1&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak stats" />
-
 <img src="https://github-profile-trophy.vercel.app/?username=Esraa-mohamed1&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Esraa-mohamed1&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" />
 
 </div>
 
@@ -156,6 +153,6 @@ I'm passionate about AI, open source, and turning real-world challenges into sma
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=F72585&center=true&vCenter=true&width=420&lines=Press+START+to+collaborate;GAME+ON+%F0%9F%8E%AE" alt="Footer typing animation" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A00,50:F72585,100:7B2FF7&height=120&section=footer" alt="Footer wave" />
 
 </div>
