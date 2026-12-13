@@ -24,7 +24,7 @@
 ┌──────────────────────────────────────────────────────────────┐
 │  NAME    : Esraa Mohamed                                     │
 │  CLASS   : Full-Stack Developer & NTI Instructor             │
-│  GUILD   : ITI Open Source Full-Stack Track (Minya Branch)   │
+│  GUILD   : ITI Open Source Full-Stack Track                  │
 │  TITLES  : ECPC Finalist • Huawei ICT Gold Medalist          │
 │  FOCUS   : Clean architecture • AI-driven solutions • Agile  │
 └──────────────────────────────────────────────────────────────┘
@@ -32,7 +32,7 @@
 
 👩‍💻 Full-stack developer with strong hands-on experience building responsive, scalable web and mobile apps with **Flutter, Vue.js, React, Node.js, PHP, Django, and MongoDB**.
 👩‍🏫 **Full Stack Instructor at NTI**, teaching MEAN and MERN stacks and helping trainees ship real projects (and survive their first merge conflict).
-🎓 Graduate of **ITI's Open Source Full-Stack Professional Training Program (Minya Branch)**.
+🎓 Graduate of **ITI's Open Source Full-Stack Professional Training Program**.
 🛠️ Passionate about clean architecture, AI-driven solutions, and agile software development.
 🏆 ECPC finalist and Huawei ICT Gold Medalist with a solid track record of delivering impactful software.
 
@@ -58,19 +58,56 @@
 
 **⚔️ Front-End**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,flutter,html,css,tailwind,bootstrap,js,ts&theme=dark" alt="Front-end skills" />
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" /><br /><sub><b>Next.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="48" height="48" alt="Angular" /><br /><sub><b>Angular</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="48" height="48" alt="Vue.js" /><br /><sub><b>Vue.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="Flutter" /><br /><sub><b>Flutter</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" /><br /><sub><b>HTML5</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" /><br /><sub><b>CSS3</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" /><br /><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" height="48" alt="Bootstrap" /><br /><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+  </tr>
+</table>
 
 **🛡️ Back-End**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel,django,python&theme=dark" alt="Back-end skills" />
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" /><br /><sub><b>Node.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="48" height="48" alt="NestJS" /><br /><sub><b>NestJS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP" /><br /><sub><b>PHP</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="48" height="48" alt="Laravel" /><br /><sub><b>Laravel</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=django&theme=dark" width="48" height="48" alt="Django" /><br /><sub><b>Django</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
+  </tr>
+</table>
 
 **💎 Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="Databases" />
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" /><br /><sub><b>MySQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+  </tr>
+</table>
 
 **🧰 DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,redhat,bash&theme=dark" alt="DevOps and tools" />
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redhat&theme=dark" width="48" height="48" alt="Red Hat" /><br /><sub><b>Red Hat</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -113,6 +150,12 @@
 ![CCNA](https://img.shields.io/badge/🏅_Cisco-CCNA_Certified-1BA0D7?style=for-the-badge&labelColor=0D1117)
 ![HCAI](https://img.shields.io/badge/📜_Huawei-HCAI_Certified-CF0A2C?style=for-the-badge&labelColor=0D1117)
 ![IBM](https://img.shields.io/badge/🏆_IBM_Cloud-Developer_Badge_Winner-1F70C1?style=for-the-badge&labelColor=0D1117)
+
+**🚀 Real Production Apps Shipped**
+
+<a href="https://astar.click"><img src="https://img.shields.io/badge/🚀_Astar-AI_Exams_%26_Courses_Platform-7B2FF7?style=for-the-badge&labelColor=0D1117" alt="Astar" /></a>
+<a href="https://yshfeen.com"><img src="https://img.shields.io/badge/🚀_Yashfeen-Medical_%26_Blood_Bank_Platform-F72585?style=for-the-badge&labelColor=0D1117" alt="Yashfeen" /></a>
+<a href="https://darab.academy"><img src="https://img.shields.io/badge/🚀_Darab-E--Learning_Academy_Builder-FF8A00?style=for-the-badge&labelColor=0D1117" alt="Darab" /></a>
 
 </div>
 
