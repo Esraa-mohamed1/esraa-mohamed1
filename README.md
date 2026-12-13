@@ -30,7 +30,7 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
-👩‍💻 Full-stack developer with strong hands-on experience building responsive, scalable web and mobile apps with **Flutter, Vue.js, React, Node.js, PHP, Django, and MongoDB**.
+👩‍💻 Full-stack developer with strong hands-on experience building responsive, scalable web and mobile apps with **Flutter, Vue.js, React, Node.js, PHP, Django, and Database**.
 👩‍🏫 **Full Stack Instructor at NTI**, teaching MEAN and MERN stacks and helping trainees ship real projects (and survive their first merge conflict).
 🎓 Graduate of **ITI's Open Source Full-Stack Professional Training Program**.
 🛠️ Passionate about clean architecture, AI-driven solutions, and agile software development.
