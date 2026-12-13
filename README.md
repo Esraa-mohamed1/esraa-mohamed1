@@ -171,15 +171,22 @@
 
 <br/>
 
-<!-- ═════════════ STATS ═════════════ -->
-## 📊 Player Stats (git blame Says It Was Me)
+<!-- ═════════════ LIVE PROJECTS ═════════════ -->
+## 🌐 Live in Production (Not Just on localhost)
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Esraa-mohamed1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Esraa-mohamed1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+| 🎮 Live Level | 🧠 What It Does | 🧩 Tech Stack | 🔗 Play It |
+|---|---|---|---|
+| **Astar** | Online courses and exams platform with an AI-powered exam auto-correction system | React.js, Node.js, AI Auto-Correction | [astar.click](https://astar.click) |
+| **Yashfeen** | Medical platform and blood bank system for donation requests and appointment booking | React.js, Django, SQL | [yshfeen.com](https://yshfeen.com) |
+| **Darab** | E-learning platform with a drag-and-drop builder for branded academy sites | React.js, Django, Page Builder | [darab.academy](https://darab.academy) |
 
-<img src="https://github-profile-trophy.vercel.app/?username=Esraa-mohamed1&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+<br/>
+
+<a href="https://astar.click"><img src="https://img.shields.io/badge/▶_PLAY-Astar-7B2FF7?style=for-the-badge&labelColor=0D1117" alt="Open Astar" /></a>
+<a href="https://yshfeen.com"><img src="https://img.shields.io/badge/▶_PLAY-Yashfeen-F72585?style=for-the-badge&labelColor=0D1117" alt="Open Yashfeen" /></a>
+<a href="https://darab.academy"><img src="https://img.shields.io/badge/▶_PLAY-Darab-FF8A00?style=for-the-badge&labelColor=0D1117" alt="Open Darab" /></a>
 
 </div>
 
